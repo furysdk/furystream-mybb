@@ -1,0 +1,6 @@
+Paste any of these into a post:
+
+[fs]abcDEF123456[/fs]
+[fury]abcDEF123456[/fury]
+
+Replace abcDEF123456 with your own file id.

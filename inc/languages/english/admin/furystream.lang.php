@@ -1,0 +1,29 @@
+<?php
+$l['furystream_group_title'] = 'FuryStream';
+$l['furystream_group_desc'] = 'Embed FuryStream videos in posts with [fs]FILEID[/fs] or [fury]FILEID[/fury].';
+$l['furystream_enabled_title'] = 'Enable FuryStream embeds';
+$l['furystream_enabled_desc'] = 'When off, the tags are shown as plain text.';
+$l['furystream_apikey_title'] = 'API key (optional)';
+$l['furystream_apikey_desc'] = 'Only needed for the "FuryStream videos" list in this control panel. Embedding needs no key. Use a read-only key (starts with fsk_). The key is never shown to visitors.';
+$l['furystream_maxembeds_title'] = 'Maximum embeds per post';
+$l['furystream_maxembeds_desc'] = 'Extra tags stay as text. Use 0 for no limit.';
+$l['furystream_groups_title'] = 'Usergroups that see embeds';
+$l['furystream_groups_desc'] = 'Members of these groups see the player. Others see the tag as text.';
+
+$l['furystream_menu'] = 'FuryStream videos';
+$l['furystream_can_manage'] = 'Can view FuryStream videos?';
+$l['furystream_videos'] = 'FuryStream videos';
+$l['furystream_videos_desc'] = 'Your videos from FuryStream. Copy the code and paste it into a post.';
+$l['furystream_no_key'] = 'No API key is set yet. Add one under Configuration > Settings > FuryStream to see your videos here. Embedding by file id works without a key.';
+$l['furystream_search'] = 'Search';
+$l['furystream_search_placeholder'] = 'Title contains...';
+$l['furystream_next_page'] = 'Next page';
+$l['furystream_col_title'] = 'Title';
+$l['furystream_col_id'] = 'File id';
+$l['furystream_col_status'] = 'Status';
+$l['furystream_col_views'] = 'Views';
+$l['furystream_col_duration'] = 'Length';
+$l['furystream_col_code'] = 'Copy code';
+$l['furystream_copy'] = 'Copy';
+$l['furystream_no_videos'] = 'No videos found.';
+$l['furystream_api_error'] = 'Could not load videos: {1}';
