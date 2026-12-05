@@ -25,7 +25,7 @@ function furystream_info()
         'website'       => 'https://github.com/furysdk/furystream-mybb',
         'author'        => 'Anežka Křenková',
         'authorsite'    => 'https://github.com/furysdk/furystream-mybb',
-        'version'       => '1.0.0',
+        'version'       => '1.0.1',
         'codename'      => 'furystream',
         'compatibility' => '18*',
     );

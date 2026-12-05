@@ -40,7 +40,7 @@ With an API key set, **Configuration > FuryStream videos** shows your videos. Cl
 
 **Why does my tag show as text?** The file id must be 12 letters and digits, the plugin must be enabled, your usergroup must be allowed, and the post must allow MyCode.
 
-**Is there an editor button?** Not in 1.0.0.
+**Is there an editor button?** Not in 1.0.1.
 
 ## Development
 
